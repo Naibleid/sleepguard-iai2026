@@ -1,0 +1,27 @@
+# ── Datos de sesión y evaluación (NO subir datos ficticios o de prueba) ──
+# Estos se generan al ejecutar el sistema con datos reales del equipo.
+logs/
+datos/
+*.csv
+
+# ── Entornos virtuales ──
+venv/
+env/
+.venv/
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# ── Sistema operativo ──
+.DS_Store
+Thumbs.db
+
+# ── Editor / IDE ──
+.vscode/
+.idea/
+*.swp

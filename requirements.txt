@@ -1,0 +1,7 @@
+opencv-python==4.9.0.80
+mediapipe==0.10.14
+numpy==1.26.4
+pygame==2.5.2
+streamlit==1.36.0
+pandas==2.2.2
+plotly==5.22.0
